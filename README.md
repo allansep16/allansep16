@@ -1,19 +1,24 @@
 # Olá, eu sou Allan Pereira da Silva 👋
 
-## 🎓 Sobre Mim
+Desenvolvedor Full Stack Júnior, tecnólogo em Análise e Desenvolvimento de Sistemas pela Faculdade Flamingo (conclusão em dezembro de 2025), de São Paulo – SP.
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor em formação com foco em soluções de software. Minha paixão é construir sistemas eficientes, explorando tanto o **Front-End** (com React e React Native) quanto o **Back-End** (com Java).
+Construo aplicações web e mobile completas, do front-end ao banco de dados, e busco minha primeira oportunidade profissional em desenvolvimento de software. Minha experiência anterior em logística e WMS me ajuda a criar sistemas ligados a problemas reais de operação, como entregas, pedidos e estoque.
 
-## 🛠️ Minhas Habilidades
+## 🛠️ Tecnologias
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Front-End** | JavaScript, React, React Native, HTML5, CSS3 |
-| **Back-End** | Java,Node.JS,Lógica de Programação |
-| **Banco de Dados** | SQL, MySQL, Oracle |
-| **Ferramentas** | Git, GitHub, VS Code, Figma, Metodologias Ágeis |
+- **Front-end:** JavaScript, React, React Native, HTML5, CSS3
+- **Back-end:** Node.js, Express, Java, APIs REST, JWT, bcrypt
+- **Banco de dados:** MySQL
+- **Ferramentas e práticas:** Git, GitHub, Vercel, Railway, noções de AWS, Scrum e Kanban
+- **Em estudo:** TypeScript
 
-## 🔗 Conecte-se Comigo
+## 🚀 Projetos em destaque
 
-- [Meu LinkedIn](https://www.linkedin.com/in/allan-pereira-da )
-- Email: allap599.ap@gmail.com
+- **[RotaFacil](https://github.com/allansep16/RotaFacil)** — app mobile de gestão de entregas, com status, mapa, ligação para o cliente e funcionamento offline. React Native, Expo, React Navigation, Context API e AsyncStorage.
+- **[Pizzaria Rokarin](https://github.com/allansep16/PizzariaRokarin)** — sistema de pedidos online com cardápio, carrinho persistente, checkout e painel administrativo. React, Vite, Node.js, Express e MySQL.
+- **[Nosso Lar](https://github.com/allansep16/NossoLar)** — site e painel de gestão para casa de repouso, com login, residentes e controle de medicação. React, Vite, Node.js, Express, MySQL, JWT e bcrypt.
+- **[Sistema de Gestão de Estoque](https://github.com/allansep16/SistemaDeEstoque)** — CRUD de produtos com resumo de estoque e valor total. React, Node.js, Express e MySQL.
+
+## 🔗 Conecte-se comigo
+
+- [LinkedIn](https://www.linkedin.com/in/allan-pereira-da/)
